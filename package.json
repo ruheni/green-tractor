@@ -61,7 +61,7 @@
     "inngest": "^2.6.0",
     "lucide-react": "^0.263.1",
     "marked": "^9.0.3",
-    "next": "^13.5.1",
+    "next": "^16.1.5",
     "next-auth": "^4.22.5",
     "next-cloudinary": "^4.22.0",
     "postcss": "8.4.27",
