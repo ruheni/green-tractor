@@ -35,7 +35,7 @@
     "@react-email/head": "0.0.5",
     "@react-email/html": "0.0.4",
     "@react-email/img": "0.0.5",
-    "@react-email/markdown": "0.0.5",
+    "@react-email/markdown": "0.0.18",
     "@react-email/text": "0.0.5",
     "@react-icons/all-files": "^4.1.0",
     "@segment/analytics-next": "^1.54.0",
